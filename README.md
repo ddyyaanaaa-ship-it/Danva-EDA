@@ -9,6 +9,27 @@
 3. Raveska Hinayah
 4. Asysyifa Ainaya Zahra
 
+##  Rotasi Peran, & Kebijakan Kontribusi
+
+## Anggota Kelompok DANVA
+| Nama Anggota | NIM | Fokus Analisis & Kontribusi Utama |
+| --- | --- | --- |
+| **Diyanatul Fauziyah** | 0110225132 | Pipeline *data quality* & *data cleaning* (`01_quality`, `02_cleaning`), desain arsitektur workflow KNIME, pemodelan lanjut (`05_advanced`), pengelolaan Git, serta analisis **Pertanyaan Turunan 2** |
+| **Nasya Awaliyah** | 0110225147 | Penyusunan dokumen laporan utama (M1–M5), kurasi visualisasi eksplanatori & *data storytelling*, sintesis **Pertanyaan Payung**, serta desain slide presentasi |
+| **Raveska Hinayah** | 0110225178 | Penyusunan kamus data (`data_dictionary.md`), audit log transparansi AI (`AI_usage_log.md`), validasi angka perbandingan M4, serta analisis **Pertanyaan Turunan 1** |
+| **Asy Syifa Ainaya Zahra** | 0110225135 | Eksplorasi dan analisis data (EDA), interpretasi hasil visualisasi, dokumentasi hasil analisis, serta analisis **Pertanyaan Turunan 3** |
+
+## Rotasi Peran Resmi per Milestone (M1–M5)
+Sesuai ketentuan proyek, peran **Koordinator**, **Data Engineer**, **Analis**, dan **Penulis / Visual Designer** digilir pada setiap milestone agar seluruh anggota menguasai keseluruhan alur proyek menjelang *oral defense*:
+
+| Milestone | Koordinator | Data Engineer | Analis | Penulis / Visual Designer |
+| --- | --- | --- | --- | --- |
+| **M1** (Proposal & Akuisisi) | Diyanatul Fauziyah | Nasya Awaliyah | Raveska Hinayah | Asy Syifa Ainaya Zahra |
+| **M2** (Data Quality Report) | Nasya Awaliyah | Raveska Hinayah | Asy Syifa Ainaya Zahra | Diyanatul Fauziyah |
+| **M3** (EDA Tahap 1) | Raveska Hinayah | Asy Syifa Ainaya Zahra | Diyanatul Fauziyah & Nasya Awaliyah | Raveska Hinayah |
+| **M4** (Workflow KNIME) | Asy Syifa Ainaya Zahra | Diyanatul Fauziyah | Nasya Awaliyah | Raveska Hinayah |
+| **M5** (Produk Akhir) | Diyanatul Fauziyah | Nasya Awaliyah | Raveska Hinayah | Asy Syifa Ainaya Zahra |
+
 ## Deskripsi singkat
 Proyek ini menganalisis data transaksi supermarket untuk memahami pola nilai transaksi, kelompok produk, kota/cabang, tipe pelanggan, dan metode pembayaran.
 
